@@ -1,21 +1,46 @@
-general.import = [ "~/.config/omarchy/current/theme/alacritty.toml" ]
+[general]
+live_config_reload = true
+working_directory = "None"
+
+# Themes --
+import = [ 
+  "~/.config/alacritty/nordic.toml",
+  "~/.config/alacritty/keybinds.toml"
+]
+
+[window]
+title = "Alacritty"
+decorations = "none"
+blur = true
+opacity = 0.9
+padding.x = 10
+padding.y = 10
+
+[window.dimensions]
+columns = 160
+lines = 80
+
+[cursor.style]
+shape= "Beam"
+blinking = "Never"
+
+[colors]
+#transparent_background_colors = true
+draw_bold_text_with_bright_colors = true
 
 [env]
 TERM = "xterm-256color"
 
 [font]
-normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
-bold = { family = "JetBrainsMono Nerd Font", style = "Bold" }
-italic = { family = "JetBrainsMono Nerd Font", style = "Italic" }
-size = 9
+#glyph_offset = { x = 1, y = 0 }
+#normal.family = "MesloLGS Nerd Font Mono"
+normal.style = "Regular"
+size = 14.0
 
-[window]
-padding.x = 14
-padding.y = 14
-decorations = "None"
+[font.bold]
+#family = "MesloLGS Nerd Font Mono"
+style = "Bold"
 
-[keyboard]
-bindings = [
-{ key = "Insert", mods = "Shift", action = "Paste" },
-{ key = "Insert", mods = "Control", action = "Copy" }
-]
+[font.italic]
+#family = "MesloLGS Nerd Font Mono"
+style = "Italic"
